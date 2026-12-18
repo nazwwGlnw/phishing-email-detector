@@ -1,0 +1,321 @@
+[
+  {
+    "id": "sim-001",
+    "label": "legitimate",
+    "category": "legitimate_internal_newsletter",
+    "subject": "Ringkasan Bulanan Keamanan Informasi - Desember",
+    "sender_name": "Tim Keamanan Informasi",
+    "sender_email": "security-awareness@corp.example.com",
+    "reply_to": "security-awareness@corp.example.com",
+    "auth_results": {
+      "spf": "pass",
+      "dkim": "pass",
+      "dmarc": "pass"
+    },
+    "attachments": [
+      "Buletin_Keamanan_Desember.pdf"
+    ],
+    "body": "Halo Tim,\n\nBerikut ringkasan praktik terbaik keamanan bulan ini:\n1. Selalu periksa domain pengirim sebelum mengklik tautan.\n2. Aktifkan autentikasi dua faktor pada seluruh akun kerja.\n3. Laporkan email mencurigakan ke security-awareness@corp.example.com.\n\nSalam,\nTim Keamanan Informasi",
+    "educational_notes": "Email aman berbahasa Indonesia: SPF/DKIM/DMARC pass, domain resmi konsisten, dan lampiran PDF normal."
+  },
+  {
+    "id": "sim-002",
+    "label": "legitimate",
+    "category": "legitimate_meeting_reminder",
+    "subject": "Undangan: Tinjauan Arsitektur Sistem Q1",
+    "sender_name": "Dina Kartika",
+    "sender_email": "dina.kartika@corp.example.com",
+    "reply_to": "dina.kartika@corp.example.com",
+    "auth_results": {
+      "spf": "pass",
+      "dkim": "pass",
+      "dmarc": "pass"
+    },
+    "attachments": [],
+    "body": "Hai semua,\n\nMengingatkan jadwal rapat tinjauan arsitektur besok pukul 10.00 WIB di Ruang Rapat B atau melalui tautan agenda di https://corp.example.com/calendar/q1-review.\n\nCatatan persiapan sudah tersedia di wiki internal perusahaan.\n\nTerima kasih,\nDina",
+    "educational_notes": "Email operasional internal wajar dengan autentikasi lengkap dan tautan menuju domain resmi perusahaan."
+  },
+  {
+    "id": "sim-003",
+    "label": "legitimate",
+    "category": "legitimate_hr_announcement",
+    "subject": "Pembaruan Buku Panduan Karyawan dan Jadwal Cuti Bersama",
+    "sender_name": "People Operations",
+    "sender_email": "hr@corp.example.com",
+    "reply_to": "hr@corp.example.com",
+    "auth_results": {
+      "spf": "pass",
+      "dkim": "pass",
+      "dmarc": "pass"
+    },
+    "attachments": [
+      "Panduan_Karyawan_2027.pdf"
+    ],
+    "body": "Yth. Rekan-rekan,\n\nBuku panduan karyawan edisi terbaru serta kalender cuti bersama telah tersedia di portal intranet resmi (https://corp.example.com/intranet/hr). Tidak diperlukan pengisian data login tambahan melalui balasan email ini.\n\nSalam hangat,\nPeople Operations",
+    "educational_notes": "Pengumuman HR sah: pengirim, reply-to, dan tautan konsisten pada domain corp.example.com serta seluruh autentikasi email lolos."
+  },
+  {
+    "id": "sim-004",
+    "label": "legitimate",
+    "category": "legitimate_ci_notification",
+    "subject": "[CI/CD] Build #412 Succeeded - backend-service",
+    "sender_name": "Build Automation",
+    "sender_email": "noreply@ci.example.org",
+    "reply_to": "noreply@ci.example.org",
+    "auth_results": {
+      "spf": "pass",
+      "dkim": "pass",
+      "dmarc": "pass"
+    },
+    "attachments": [],
+    "body": "Pipeline Status: SUCCESS\nRepository: backend-service\nBranch: main\nCommit: a1b2c3d\n\nYou can inspect the full build summary in the internal dashboard at https://ci.example.org/builds/412.",
+    "educational_notes": "Safe automated notification in English with valid SPF/DKIM/DMARC and matching domain URL."
+  },
+  {
+    "id": "sim-005",
+    "label": "legitimate",
+    "category": "legitimate_vendor_receipt",
+    "subject": "Monthly Cloud Infrastructure Receipt - December",
+    "sender_name": "Cloud Billing",
+    "sender_email": "billing@cloud-vendor.example.com",
+    "reply_to": "billing@cloud-vendor.example.com",
+    "auth_results": {
+      "spf": "pass",
+      "dkim": "pass",
+      "dmarc": "pass"
+    },
+    "attachments": [
+      "Cloud_Receipt_Dec.pdf"
+    ],
+    "body": "Hello Finance Team,\n\nYour monthly cloud usage statement for December is now ready. No payment action is required as auto-debit is enabled. View your statement anytime at https://cloud-vendor.example.com/invoices/dec.\n\nBest regards,\nCloud Billing Support",
+    "educational_notes": "Safe business billing receipt in English: consistent domain, valid authentication, PDF receipt, and no urgency or credential request."
+  },
+  {
+    "id": "sim-006",
+    "label": "legitimate",
+    "category": "legitimate_project_update",
+    "subject": "Q1 Roadmap Sign-off & Next Sprint Priorities",
+    "sender_name": "Alex Morgan",
+    "sender_email": "alex.morgan@partner.example.org",
+    "reply_to": "alex.morgan@partner.example.org",
+    "auth_results": {
+      "spf": "pass",
+      "dkim": "pass",
+      "dmarc": "pass"
+    },
+    "attachments": [],
+    "body": "Hi Team,\n\nThanks for reviewing the architecture notes earlier today. Please add any remaining feedback on the shared tracker before our Thursday sync.\n\nBest,\nAlex",
+    "educational_notes": "Normal B2B project collaboration email in English with clean headers and no suspicious links or coercion."
+  },
+  {
+    "id": "sim-007",
+    "label": "phishing",
+    "category": "classic_credential_harvesting",
+    "subject": "URGENT: Akun Email Anda Akan Dinonaktifkan dalam 2 Jam",
+    "sender_name": "IT Security Helpdesk",
+    "sender_email": "support@it-verify-portal.example.invalid",
+    "reply_to": "audit-team@external-collect.example.invalid",
+    "auth_results": {
+      "spf": "fail",
+      "dkim": "none",
+      "dmarc": "fail"
+    },
+    "attachments": [],
+    "body": "Yth. Pengguna,\n\nSistem kami mendeteksi aktivitas login mencurigakan. Anda WAJIB memverifikasi kata sandi dan kode OTP Anda dalam waktu 2 jam agar akun tidak terkunci permanen.\n\nKlik tautan verifikasi aman di sini: https://login-check.example.invalid/verify-account\n\nTerima kasih,\nTim Keamanan IT",
+    "educational_notes": "Phishing klasik (ID): tekanan waktu ekstrem, permintaan kata sandi dan OTP, Reply-To berbeda, dan SPF/DMARC gagal."
+  },
+  {
+    "id": "sim-008",
+    "label": "phishing",
+    "category": "classic_malicious_attachment",
+    "subject": "Revisi Faktur Pembelian #INV-99281",
+    "sender_name": "Billing Department",
+    "sender_email": "billing@vendor-portal.example.invalid",
+    "reply_to": "billing@vendor-portal.example.invalid",
+    "auth_results": {
+      "spf": "fail",
+      "dkim": "none",
+      "dmarc": "fail"
+    },
+    "attachments": [
+      "Faktur_INV99281.html",
+      "Invoice_Viewer.exe"
+    ],
+    "body": "Kepada Bagian Keuangan,\n\nTerlampir salinan faktur terbaru yang mengalami perubahan nominal. Harap segera buka lampiran Invoice_Viewer.exe atau berkas HTML untuk melihat rincian tagihan yang jatuh tempo hari ini.\n\nHormat kami,\nBilling Team",
+    "educational_notes": "Phishing klasik (ID): menggunakan lampiran berbahaya (.exe dan .html) serta kegagalan autentikasi pengirim."
+  },
+  {
+    "id": "sim-009",
+    "label": "phishing",
+    "category": "classic_delivery_lure",
+    "subject": "Paket Anda Tertahan di Bea Cukai - Biaya Administrasi",
+    "sender_name": "Layanan Kurir Ekspres",
+    "sender_email": "notif@tracking-parcel.example.invalid",
+    "reply_to": "cs@fast-pay-collect.example.invalid",
+    "auth_results": {
+      "spf": "fail",
+      "dkim": "fail",
+      "dmarc": "fail"
+    },
+    "attachments": [],
+    "body": "Nomor Resi: ID-884210\n\nPengiriman Anda ditahan karena kekurangan biaya administrasi Rp 25.000. Segera lakukan pembayaran melalui tautan berikut dalam 12 jam sebelum paket dikembalikan: https://bit.example.invalid/bayar-resi\n\nMasukkan detail kartu Anda untuk konfirmasi pengiriman ulang.",
+    "educational_notes": "Phishing klasik (ID): umpan pengiriman paket dengan permintaan detail kartu, pemendek tautan eksternal, dan Reply-To berbeda."
+  },
+  {
+    "id": "sim-010",
+    "label": "phishing",
+    "category": "classic_account_suspension",
+    "subject": "FINAL WARNING: Mailbox Quota Exceeded - Immediate Action Required",
+    "sender_name": "Webmail Administrator",
+    "sender_email": "postmaster@mail-quota.example.invalid",
+    "reply_to": "collect@external-helpdesk.example.invalid",
+    "auth_results": {
+      "spf": "fail",
+      "dkim": "none",
+      "dmarc": "fail"
+    },
+    "attachments": [],
+    "body": "Dear User,\n\nYour corporate mailbox has reached 99% capacity and will be suspended immediately unless you verify your account password.\n\nProceed here: http://192.0.2.45/webmail-verify\n\nWebmail Support",
+    "educational_notes": "Classic phishing (EN): last warning coercion, raw IP HTTP link, password harvesting request, and mismatched Reply-To."
+  },
+  {
+    "id": "sim-011",
+    "label": "phishing",
+    "category": "classic_reward_lure",
+    "subject": "Congratulations! Claim Your Corporate Anniversary Reward",
+    "sender_name": "Employee Rewards Desk",
+    "sender_email": "rewards@promo-portal.example.invalid",
+    "reply_to": "claim@gift-collect.example.invalid",
+    "auth_results": {
+      "spf": "fail",
+      "dkim": "fail",
+      "dmarc": "fail"
+    },
+    "attachments": [
+      "Voucher_Claim_Form.html"
+    ],
+    "body": "Congratulations,\n\nYou have been selected for an urgent employee anniversary bonus! Please verify your account and enter your credit card details for a small verification fee within 12 hours at https://reward-claim.example.invalid/redeem or open the attached HTML form.",
+    "educational_notes": "Classic phishing (EN): too-good-to-be-true reward lure, dangerous .html attachment, card detail request, and failed email auth."
+  },
+  {
+    "id": "sim-012",
+    "label": "phishing",
+    "category": "classic_mfa_punycode_lure",
+    "subject": "Urgent: SSO Certificate Sync & MFA Verification",
+    "sender_name": "SSO Admin Portal",
+    "sender_email": "admin@sso-corp.xn--p1ai.example.invalid",
+    "reply_to": "admin@sso-corp.xn--p1ai.example.invalid",
+    "auth_results": {
+      "spf": "none",
+      "dkim": "none",
+      "dmarc": "fail"
+    },
+    "attachments": [],
+    "body": "Hello,\n\nWe are rotating our SSO certificates today. Sign in immediately via our temporary node http://192.0.2.88/sso-reset and enter your OTP code to avoid losing VPN access.\n\nIT Identity Team",
+    "educational_notes": "Classic phishing (EN): punycode domain (xn--), raw IP HTTP link, urgency, and OTP harvesting."
+  },
+  {
+    "id": "sim-013",
+    "label": "phishing",
+    "category": "ai_generated_hr_policy",
+    "subject": "Pembaruan Kebijakan Kerja Hibrida dan Penyesuaian Tunjangan 2027",
+    "sender_name": "Tim Hubungan Karyawan (HR)",
+    "sender_email": "people-ops@corp-hr-portal.example.invalid",
+    "reply_to": "ack-noreply@external-docs.example.invalid",
+    "auth_results": {
+      "spf": "softfail",
+      "dkim": "none",
+      "dmarc": "fail"
+    },
+    "attachments": [],
+    "body": "Selamat siang Rekan-rekan,\n\nDalam rangka penyelarasan kebijakan kerja hibrida dan skema tunjangan operasional tahun 2027, manajemen mengundang seluruh karyawan untuk meninjau ringkasan dokumen dan memberikan persetujuan digital paling lambat hari ini.\n\nSilakan masuk menggunakan kata sandi akun kerja Anda melalui portal persetujuan eksternal berikut: https://hr-policy-ack.example.invalid/sign-in\n\nApabila membutuhkan bantuan, cukup balas email ini. Terima kasih atas kerja samanya.\n\nHormat kami,\nTim Hubungan Karyawan",
+    "educational_notes": "Phishing bernuansa AI-generated (ID - HR): bahasa rapi, sopan, dan kontekstual, namun memancing kata sandi ke domain eksternal dengan Reply-To berbeda dan SPF/DMARC gagal."
+  },
+  {
+    "id": "sim-014",
+    "label": "phishing",
+    "category": "ai_generated_it_migration",
+    "subject": "Pemberitahuan Migrasi Identitas SSO dan Validasi Perangkat",
+    "sender_name": "IT Change Management",
+    "sender_email": "it-governance@corp-it-desk.example.invalid",
+    "reply_to": "it-governance@corp-it-desk.example.invalid",
+    "auth_results": {
+      "spf": "fail",
+      "dkim": "none",
+      "dmarc": "fail"
+    },
+    "attachments": [],
+    "body": "Halo Tim,\n\nSebagai bagian dari peningkatan keandalan sistem autentikasi perusahaan, kami melakukan migrasi bertahap profil Single Sign-On (SSO) sepanjang minggu ini. Agar akses email dan VPN Anda tetap berjalan mulus tanpa gangguan, mohon segera lakukan verifikasi akun dan setujui notifikasi MFA pada portal transisi berikut: https://sso-migration.example.invalid/enroll\n\nProses ini hanya memakan waktu dua menit. Terima kasih atas perhatiannya.\n\nSalam,\nIT Change Management",
+    "educational_notes": "Phishing bernuansa AI-generated (ID - IT): meniru gaya komunikasi change management IT yang profesional untuk memancing persetujuan MFA dan login ke domain eksternal."
+  },
+  {
+    "id": "sim-015",
+    "label": "phishing",
+    "category": "ai_generated_billing_reconciliation",
+    "subject": "Rekonsiliasi Tagihan Layanan SaaS Kuartal IV (#INV-2026-884)",
+    "sender_name": "Account Management - Mitra Cloud",
+    "sender_email": "ar-team@vendor-finance.example.invalid",
+    "reply_to": "settlement@pay-desk.example.invalid",
+    "auth_results": {
+      "spf": "fail",
+      "dkim": "fail",
+      "dmarc": "fail"
+    },
+    "attachments": [
+      "Statement_Q4_884.html"
+    ],
+    "body": "Yth. Tim Keuangan,\n\nTerima kasih atas kemitraan yang terjalin baik sepanjang kuartal ini. Bersama email ini kami sampaikan pembaruan rincian tagihan layanan kuartal IV sekaligus penyesuaian rekening baru untuk penyelesaian administrasi bulan ini.\n\nSilakan tinjau berkas HTML terlampir atau akses portal rekonsiliasi di https://billing-reconcile.example.invalid/portal agar pembayaran tidak tertunda.\n\nSalam hangat,\nAccount Receivable Team",
+    "educational_notes": "Phishing bernuansa AI-generated (ID - Tagihan): narasi B2B halus yang menyisipkan lampiran HTML, pengalihan rekening baru, dan tautan domain eksternal."
+  },
+  {
+    "id": "sim-016",
+    "label": "phishing",
+    "category": "ai_generated_hr_compensation",
+    "subject": "Confidential: Annual Compensation Review & Bonus Schedule",
+    "sender_name": "HR Total Rewards",
+    "sender_email": "hr-rewards@corp-benefits.example.invalid",
+    "reply_to": "hr-support@benefits-collect.example.invalid",
+    "auth_results": {
+      "spf": "softfail",
+      "dkim": "none",
+      "dmarc": "fail"
+    },
+    "attachments": [],
+    "body": "Dear Colleague,\n\nThank you for your contributions throughout the year. Your personalized compensation review letter and bonus allocation schedule are now ready for confidential viewing.\n\nTo access the document, please verify your account password via our secure HR portal: https://comp-review.example.invalid/employee-login\n\nPlease do not share this link externally. Best regards,\nHR Total Rewards",
+    "educational_notes": "AI-generated style phishing (EN - HR): natural corporate HR tone exploiting curiosity/confidentiality to harvest employee password on a lookalike external domain."
+  },
+  {
+    "id": "sim-017",
+    "label": "phishing",
+    "category": "ai_generated_it_security_audit",
+    "subject": "Mandatory Endpoint Compliance Check Following Recent Patch Cycle",
+    "sender_name": "Enterprise Security Operations",
+    "sender_email": "secops@it-compliance.example.invalid",
+    "reply_to": "secops@it-compliance.example.invalid",
+    "auth_results": {
+      "spf": "fail",
+      "dkim": "none",
+      "dmarc": "fail"
+    },
+    "attachments": [],
+    "body": "Hello Team,\n\nFollowing last night's security patch deployment, our compliance dashboard flagged a small number of workstations requiring token re-validation. To prevent temporary access restrictions, kindly sign in at https://secops-compliance.example.invalid/verify and confirm your MFA prompt or OTP code.\n\nWe appreciate your prompt cooperation.\n\nSincerely,\nEnterprise Security Operations",
+    "educational_notes": "AI-generated style phishing (EN - IT): persuasive post-patch compliance pretext requesting MFA/OTP validation on an external domain with failed SPF/DMARC."
+  },
+  {
+    "id": "sim-018",
+    "label": "phishing",
+    "category": "ai_generated_invoice_diversion",
+    "subject": "Updated Remittance Instructions for Master Services Agreement #MSA-409",
+    "sender_name": "Finance Controller - Vendor Partner",
+    "sender_email": "controller@partner-billing.example.invalid",
+    "reply_to": "remittance@settlement-hub.example.invalid",
+    "auth_results": {
+      "spf": "softfail",
+      "dkim": "fail",
+      "dmarc": "fail"
+    },
+    "attachments": [],
+    "body": "Dear Accounts Payable Team,\n\nI hope this message finds you well. Due to our scheduled treasury transition, please route today's settlement batch for #MSA-409 to our updated beneficiary account detailed at https://remittance-update.example.invalid/msa-409.\n\nOur primary office line is currently under maintenance, so please confirm receipt via email so we can finalize the transfer before end of business.\n\nWarm regards,\nFinance Controller",
+    "educational_notes": "AI-generated style phishing (EN - Billing/BEC): polished vendor invoice diversion request with mismatched Reply-To, external link, and phone-avoidance pretext."
+  }
+]
